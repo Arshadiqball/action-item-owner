@@ -1,0 +1,14 @@
+{
+  "roster": [
+    "Sam",
+    "Nia"
+  ],
+  "today": "2026-04-01",
+  "actions": [
+    {
+      "action": "Send the form copy",
+      "owner": "Sam",
+      "due": "2026-04-03"
+    }
+  ]
+}
